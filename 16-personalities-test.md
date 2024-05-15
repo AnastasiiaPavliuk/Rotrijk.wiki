@@ -1,9 +1,9 @@
-Justin - ENTP, Debater , gemini
+Justin - ENTP, Debater , Gemini
 
 Anastasiia - ESFJ, Consul , Scorpio
 
-Esterre - ENFJ, Protagonist 
+Esterre - ENFJ, Protagonist, Gemini 
 
 Sam - INFP, mediator
 
-Isa - ENFP, Campaigner
+Isa - ENFP, Campaigner, Aquarius
