@@ -1,4 +1,4 @@
-Justin - ENTP, Debater
+Justin - ENTP, Debater , gemini
 
 Anastasiia - ESFJ, Consul , Scorpio
 
