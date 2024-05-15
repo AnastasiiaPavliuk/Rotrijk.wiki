@@ -6,4 +6,4 @@ Esterre -
 
 Sam - 
 
-Isa -
+Isa - ENFP, Campaigner
