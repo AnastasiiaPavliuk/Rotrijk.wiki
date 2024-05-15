@@ -2,7 +2,7 @@ Justin - ENTP, Debater
 
 Anastasiia - ESFJ, Consul
 
-Esterre - 
+Esterre - ENFJ, Protagonist 
 
 Sam - INFP, mediator
 
