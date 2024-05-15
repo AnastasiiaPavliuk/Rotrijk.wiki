@@ -1,6 +1,6 @@
 Justin - ENTP, Debater
 
-Anastasiia - 
+Anastasiia - ESFJ, Consul
 
 Esterre - 
 
