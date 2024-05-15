@@ -1,6 +1,6 @@
 Justin - ENTP, Debater
 
-Anastasiia - ESFJ, Consul
+Anastasiia - ESFJ, Consul , Scorpio
 
 Esterre - ENFJ, Protagonist 
 
