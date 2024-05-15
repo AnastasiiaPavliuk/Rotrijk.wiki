@@ -4,6 +4,6 @@ Anastasiia -
 
 Esterre - 
 
-Sam - 
+Sam - INFP, mediator
 
 Isa - ENFP, Campaigner
