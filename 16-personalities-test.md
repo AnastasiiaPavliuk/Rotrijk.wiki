@@ -4,6 +4,6 @@ Anastasiia - ESFJ, Consul , Scorpio
 
 Esterre - ENFJ, Protagonist, Gemini 
 
-Sam - INFP, mediator
+Sam - INFP, mediator, saggitarius
 
 Isa - ENFP, Campaigner, Aquarius
