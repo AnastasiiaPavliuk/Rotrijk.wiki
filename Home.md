@@ -6,6 +6,8 @@ Interactive dansing path installation.
 
 
 **Team Members:** Isa, Esterre, Sam, Anastasiia, and Justin
+**Client:** [Scapino Ballet Rotterdam ](https://www.scapinoballet.nl/en)
+
 
 ### Introduction
 
@@ -17,9 +19,6 @@ Our project is based on three main pillars: *UX Research* , *Design*, and *Devel
 
 Our goal is to establish a connection between modern dance and the personal interests of youth between the ages of 18 and 25 in different kinds of art. To see more details about our concept, you can visit the following link: [Ux Study Case](https://www.figma.com/proto/n5lIbo35KHomOXwpWjXeO5/rotrijk?page-id=67%3A2&node-id=284-3&viewport=-304%2C414%2C0.03&t=sgLJxeb1S80xnL02-1&scaling=scale-down-width&content-scaling=fixed&starting-point-node-id=284%3A3)
 
-
-### Client
-
-**Client:** [Scapino Ballet Rotterdam ](https://www.scapinoballet.nl/en)
+To explore our work further, you can check out our working file: [Miro Board](https://miro.com). Be warned, it's quite large and detailed, so it might take some time to load!
 
 
